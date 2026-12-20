@@ -1,1 +1,1 @@
-{"description":"One funny sentence: the backup plan for when the Wi-Fi dies completely.","license":"MIT","name":"wifi-dies-one-sentence","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
+{"description":"One funny sentence: a fridge-magnet soap opera for when the Wi-Fi dies completely.","license":"MIT","name":"wifi-dies-one-sentence","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"2.0.0"}
